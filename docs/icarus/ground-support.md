@@ -12,13 +12,11 @@ In development. Available only in the NeoForge 1.21.1 development builds.
 
 Air Force ground equipment moves F-302s around the hangar and re-arms them. Place each vehicle by using its item on the top of a block. Middle-clicking (pick block) a vehicle in creative keeps its stored ammunition.
 
-| Aircraft Tow Tug | F-302 Missile Trolley | Railgun Ammunition Cart |
-|:-:|:-:|:-:|
-| <img src="{{ '/assets/images/icarus/aircraft_tug.png' | relative_url }}" alt="Aircraft Tow Tug item model" width="128" height="128"> | <img src="{{ '/assets/images/icarus/missile_cart.png' | relative_url }}" alt="F-302 Missile Trolley item model" width="128" height="128"> | <img src="{{ '/assets/images/icarus/ammo_cart.png' | relative_url }}" alt="Railgun Ammunition Cart item model" width="128" height="128"> |
-
-These inventory models are simplified; the placed vehicles show additional details and visible loads.
+The vehicle previews below show the placed models, not the simplified inventory icons.
 
 ## Aircraft Tow Tug
+
+<img src="{{ '/assets/images/icarus/aircraft_tug_placed.png' | relative_url }}" alt="Placed Aircraft Tow Tug" width="192" height="192">
 
 Right-click the tug to drive it.
 
@@ -42,6 +40,17 @@ You can also sneak-right-click the tug to hitch or unhitch without boarding.
 Stop the tug before disconnecting. Disconnect the towbar before starting the aircraft's engine.
 
 ## Re-arming carts
+
+| Cart | Empty | Fully loaded |
+|:--|:-:|:-:|
+| F-302 Missile Trolley | <img src="{{ '/assets/images/icarus/missile_cart_empty.png' | relative_url }}" alt="Empty placed F-302 Missile Trolley" width="192" height="192"> | <img src="{{ '/assets/images/icarus/missile_cart_placed.png' | relative_url }}" alt="F-302 Missile Trolley carrying four missiles" width="192" height="192"> |
+| Railgun Ammunition Cart | <img src="{{ '/assets/images/icarus/ammo_cart_empty.png' | relative_url }}" alt="Empty placed Railgun Ammunition Cart" width="192" height="192"> | <img src="{{ '/assets/images/icarus/ammo_cart_placed.png' | relative_url }}" alt="Railgun Ammunition Cart carrying eight ammunition boxes" width="192" height="192"> |
+
+Ordinary cart items start empty; picked vehicles can retain their stock.
+
+| F-302 Reload Missile | Railgun Ammunition Box |
+|:-:|:-:|
+| <img src="{{ '/assets/images/icarus/f302_reload_missile.png' | relative_url }}" alt="Single F-302 Reload Missile" width="128" height="128"> | <img src="{{ '/assets/images/icarus/f302_ammo_box.png' | relative_url }}" alt="Railgun Ammunition Box item model" width="128" height="128"> |
 
 | Cart | Load with | Capacity |
 |:--|:--|:--|
