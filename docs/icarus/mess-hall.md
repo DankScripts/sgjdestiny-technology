@@ -44,6 +44,8 @@ Cooked meals start from raw ingredients:
 | <img src="{{ '/assets/images/mess-hall/foods/field_vegetable_stew.png' | relative_url }}" alt="Field Vegetable Stew" width="64" height="64"> | Field Vegetable Stew | beetroot, potato, carrot, brown mushroom |
 | <img src="{{ '/assets/images/mess-hall/foods/field_breakfast.png' | relative_url }}" alt="Field Breakfast" width="64" height="64"> | Field Breakfast | egg, raw porkchop, potato, bread |
 
+The raw porkchop in the Field Breakfast is the vanilla porkchop dropped by pigs. When cooked, the breakfast is served with sausage links.
+
 ### Assembled meals
 
 Assembled meals are built from mess hall foods the cooks have already made, so they are ready to eat straight from the crafting grid. Craft them shapelessly from a mess tray and the three foods listed. Bowls from bowl sides are handed back.
@@ -64,6 +66,9 @@ Assembled meals are built from mess hall foods the cooks have already made, so t
 | <img src="{{ '/assets/images/mess-hall/foods/field_pancake_breakfast.png' | relative_url }}" alt="Pancake Breakfast" width="64" height="64"> | Pancake Breakfast | Pancakes, Scrambled Eggs, 4 Bacon |
 | <img src="{{ '/assets/images/mess-hall/foods/field_catfish_dinner.png' | relative_url }}" alt="Fried Catfish Dinner" width="64" height="64"> | Fried Catfish Dinner | Fried Catfish, Baked Beans, Cornbread |
 | <img src="{{ '/assets/images/mess-hall/foods/field_tilapia_dinner.png' | relative_url }}" alt="Baked Tilapia Dinner" width="64" height="64"> | Baked Tilapia Dinner | Baked Tilapia, Glazed Carrots, Mashed Potatoes and Gravy |
+| <img src="{{ '/assets/images/mess-hall/foods/field_grilled_pork_chop_dinner.png' | relative_url }}" alt="Grilled Pork Chop Dinner" width="64" height="64"> | Grilled Pork Chop Dinner | Grilled Pork Chop, Mashed Potatoes and Gravy, Glazed Carrots |
+| <img src="{{ '/assets/images/mess-hall/foods/field_smothered_pork_chop_dinner.png' | relative_url }}" alt="Smothered Pork Chop Dinner" width="64" height="64"> | Smothered Pork Chop Dinner | Smothered Pork Chop, Mac and Cheese, Green Beans |
+| <img src="{{ '/assets/images/mess-hall/foods/field_breaded_pork_chop_dinner.png' | relative_url }}" alt="Breaded Pork Chop Dinner" width="64" height="64"> | Breaded Pork Chop Dinner | Breaded Pork Chop, Baked Beans, Apple Cobbler |
 
 | <img src="{{ '/assets/images/mess-hall/foods/field_pancake_breakfast_hot.png' | relative_url }}" alt="Hot Pancake Breakfast" width="64" height="64"> <img src="{{ '/assets/images/mess-hall/foods/field_turkey_dinner_hot.png' | relative_url }}" alt="Hot Turkey Dinner" width="64" height="64"> | *Hot meals steam on the tray.* | |
 
@@ -72,7 +77,7 @@ Assembled meals are built from mess hall foods the cooks have already made, so t
 Hold a field meal, sneak and right-click in the air to empty the tray. You get the empty mess tray back plus the meal's individual foods, ready to hand to another player:
 
 - **Assembled meals** give back the three foods they were made from (the Pancake Breakfast gives pancakes, scrambled eggs and 4 bacon).
-- **Cooked meals** give back their cooked parts, for example the Field Chicken Dinner gives cooked chicken, a baked potato, a carrot and bread. Stews lose their mushroom in the pot.
+- **Cooked meals** give back their cooked parts, for example the Field Chicken Dinner gives cooked chicken, a baked potato, a carrot and bread, and the Field Breakfast gives scrambled eggs, 3 sausage links, a baked potato and bread. Stews lose their mushroom in the pot.
 
 Unpacked foods are **shared portions**. They still fill hunger and saturation, but they give **no buffs**, and their tooltip says so. Shared portions don't count toward a tray's square meal bonus, and shared bowl dishes don't return another bowl because the bowl was already handed back when the meal was made. A hot meal loses its heat when unpacked.
 
@@ -135,6 +140,9 @@ Every mess hall food gives buffs, listed in its tooltip. Field meals give the st
 | Pancake Breakfast | Speed 3:00, Absorption 1:30 |
 | Fried Catfish Dinner | Water Breathing 3:00, Strength 1:30 |
 | Baked Tilapia Dinner | Dolphin's Grace 3:00, Water Breathing 3:00 |
+| Grilled Pork Chop Dinner | Resistance 3:00, Regeneration 0:10 |
+| Smothered Pork Chop Dinner | Absorption 3:00, Resistance 1:30 |
+| Breaded Pork Chop Dinner | Strength 3:00, Speed 1:30 |
 | Any **Hot** assembled meal | + Health Boost 3:00, Regeneration 0:10 |
 | Mashed Potatoes and Gravy | Absorption 1:30 |
 | Green Beans | Regeneration 0:08 |
@@ -152,6 +160,9 @@ Every mess hall food gives buffs, listed in its tooltip. Field meals give the st
 | Baked Beans | Absorption 0:45 |
 | Fried Catfish | Water Breathing 1:00 |
 | Baked Tilapia | Dolphin's Grace 0:45 |
+| Grilled Pork Chop | Resistance 1:00 |
+| Smothered Pork Chop | Absorption 1:15 |
+| Breaded Pork Chop | Strength 1:00 |
 | Chicken on a Stick | Resistance 0:15 |
 | BBQ Ribs | Strength 0:20 |
 | Turkey Leg | Regeneration 0:05 |
@@ -161,6 +172,7 @@ Every mess hall food gives buffs, listed in its tooltip. Field meals give the st
 | Pizza Slice | Haste 0:30 |
 | Dinner Roll | Regeneration 0:03 |
 | Bacon | Haste 0:15 |
+| Sausage Links | Speed 0:20 |
 
 ## Side dishes
 
@@ -184,6 +196,9 @@ All recipes are shapeless. Bowl dishes stack to 16 and return the bowl when eate
 | <img src="{{ '/assets/images/mess-hall/foods/baked_beans.png' | relative_url }}" alt="Baked Beans" width="64" height="64"> | Baked Beans | bowl, 2 pumpkin seeds, beetroot, sugar | 1 |
 | <img src="{{ '/assets/images/mess-hall/foods/fried_catfish.png' | relative_url }}" alt="Fried Catfish" width="64" height="64"> | Fried Catfish | cooked cod, wheat, egg | 2 |
 | <img src="{{ '/assets/images/mess-hall/foods/baked_tilapia.png' | relative_url }}" alt="Baked Tilapia" width="64" height="64"> | Baked Tilapia | cooked cod, 2 dried kelp | 2 |
+| <img src="{{ '/assets/images/mess-hall/foods/grilled_pork_chop.png' | relative_url }}" alt="Grilled Pork Chop" width="64" height="64"> | Grilled Pork Chop | 2 cooked porkchops, charcoal | 2 |
+| <img src="{{ '/assets/images/mess-hall/foods/smothered_pork_chop.png' | relative_url }}" alt="Smothered Pork Chop" width="64" height="64"> | Smothered Pork Chop | 2 cooked porkchops, brown mushroom, milk bucket | 2 |
+| <img src="{{ '/assets/images/mess-hall/foods/breaded_pork_chop.png' | relative_url }}" alt="Breaded Pork Chop" width="64" height="64"> | Breaded Pork Chop | cooked porkchop, wheat, egg | 2 |
 
 ## Buffet foods
 
@@ -200,6 +215,7 @@ All recipes are shapeless.
 | <img src="{{ '/assets/images/mess-hall/foods/pizza_slice.png' | relative_url }}" alt="Pizza Slice" width="64" height="64"> | Pizza Slice | bread, beetroot, cooked porkchop, milk bucket | 4 |
 | <img src="{{ '/assets/images/mess-hall/foods/dinner_roll.png' | relative_url }}" alt="Dinner Roll" width="64" height="64"> | Dinner Roll | 2 wheat, milk bucket | 4 |
 | <img src="{{ '/assets/images/mess-hall/foods/bacon.png' | relative_url }}" alt="Bacon" width="64" height="64"> | Bacon | cooked porkchop | 4 |
+| <img src="{{ '/assets/images/mess-hall/foods/sausage_links.png' | relative_url }}" alt="Sausage Links" width="64" height="64"> | Sausage Links | cooked porkchop, sugar | 3 |
 
 ## Furniture recipes
 
