@@ -163,6 +163,8 @@ Every mess hall food gives buffs, listed in its tooltip. Field meals give the st
 | Country Breakfast | Resistance 3:00, Absorption 1:30 |
 | Pork Chop and Eggs | Strength 3:00, Resistance 1:30 |
 | Hearty Breakfast | Haste 3:00, Strength 1:30 |
+| Destiny Space Deer Dinner | Strength 3:00, Regeneration 0:15 |
+| Destiny Hydroponics Plate | Health Boost 3:00, Regeneration 0:10 |
 | Any **Hot** assembled meal | + Health Boost 3:00, Regeneration 0:10 |
 | Mashed Potatoes and Gravy | Absorption 1:30 |
 | Green Beans | Regeneration 0:08 |
@@ -183,6 +185,9 @@ Every mess hall food gives buffs, listed in its tooltip. Field meals give the st
 | Grilled Pork Chop | Resistance 1:00 |
 | Smothered Pork Chop | Absorption 1:15 |
 | Breaded Pork Chop | Strength 1:00 |
+| Space Deer Steak | Strength 1:00 |
+| Mashed Alien Sweet Potato | Resistance 0:45 |
+| Stewed Sour Tomatoes | Haste 0:45 |
 | Chicken on a Stick | Resistance 0:15 |
 | BBQ Ribs | Strength 0:20 |
 | Turkey Leg | Regeneration 0:05 |
@@ -193,6 +198,7 @@ Every mess hall food gives buffs, listed in its tooltip. Field meals give the st
 | Dinner Roll | Regeneration 0:03 |
 | Bacon | Haste 0:15 |
 | Sausage Links | Speed 0:20 |
+| Kiwi Fruit Slices | Speed 0:20 |
 
 ## Side dishes
 
@@ -236,6 +242,42 @@ All recipes are shapeless.
 | <img src="{{ '/assets/images/mess-hall/foods/dinner_roll.png' | relative_url }}" alt="Dinner Roll" width="64" height="64"> | Dinner Roll | 2 wheat, milk bucket | 4 |
 | <img src="{{ '/assets/images/mess-hall/foods/bacon.png' | relative_url }}" alt="Bacon" width="64" height="64"> | Bacon | cooked porkchop | 4 |
 | <img src="{{ '/assets/images/mess-hall/foods/sausage_links.png' | relative_url }}" alt="Sausage Links" width="64" height="64"> | Sausage Links | cooked porkchop, sugar | 3 |
+
+## Destiny galley
+
+Destiny's crew lived on whatever they could grow in the hydroponics lab or bring back through the gate. These foods use only what the crew had on the show: the space deer from "The Hunt", plus the potato-like tubers, sour tomatoes and kiwi-like fruit from the hydroponics garden and alien planets. Earth Ration Packs stand in for the supplies that came through with the crew, and Brody's moonshine is still on the menu.
+
+### Destiny meals
+
+Both meals are assembled meals: craft them shapeless from a mess tray and three foods, eat them cold, or heat them in a Field Range or smoker for the hot bonus. Sneak + right-click in the air to unpack and share, like any other field meal.
+
+| | Meal | Recipe |
+|:-:|:--|:--|
+| <img src="{{ '/assets/images/mess-hall/foods/destiny_space_deer_dinner.png' | relative_url }}" alt="Destiny Space Deer Dinner" width="64" height="64"> | Destiny Space Deer Dinner | mess tray, Space Deer Steak, Mashed Alien Sweet Potato, Stewed Sour Tomatoes |
+| <img src="{{ '/assets/images/mess-hall/foods/destiny_hydroponics_plate.png' | relative_url }}" alt="Destiny Hydroponics Plate" width="64" height="64"> | Destiny Hydroponics Plate | mess tray, Mashed Alien Sweet Potato, Stewed Sour Tomatoes, Kiwi Fruit Slices |
+
+### Destiny foods
+
+| | Food | How to get it |
+|:-:|:--|:--|
+| <img src="{{ '/assets/images/mess-hall/foods/space_deer_steak.png' | relative_url }}" alt="Space Deer Steak" width="64" height="64"> | Space Deer Steak | Cook Raw Space Deer Meat in a furnace, smoker or campfire. |
+| <img src="{{ '/assets/images/mess-hall/foods/mashed_alien_sweet_potato.png' | relative_url }}" alt="Mashed Alien Sweet Potato" width="64" height="64"> | Mashed Alien Sweet Potato | bowl, 3 Alien Sweet Potatoes (shapeless). Returns the bowl. |
+| <img src="{{ '/assets/images/mess-hall/foods/stewed_sour_tomatoes.png' | relative_url }}" alt="Stewed Sour Tomatoes" width="64" height="64"> | Stewed Sour Tomatoes | bowl, 3 Sour Tomatoes (shapeless). Returns the bowl. |
+| <img src="{{ '/assets/images/mess-hall/foods/kiwi_fruit_slices.png' | relative_url }}" alt="Kiwi Fruit Slices" width="64" height="64"> | Kiwi Fruit Slices | 1 Kiwi Fruit makes 2. Buffet food. |
+| <img src="{{ '/assets/images/mess-hall/foods/earth_ration_pack.png' | relative_url }}" alt="Earth Ration Pack" width="64" height="64"> | Earth Ration Pack | paper and any 2 Icarus mess hall side dishes or buffet foods (shapeless). Restores 7 hunger, stacks to 16. |
+| <img src="{{ '/assets/images/mess-hall/foods/brodys_moonshine.png' | relative_url }}" alt="Brody's Moonshine" width="64" height="64"> | Brody's Moonshine | glass bottle, 2 Alien Sweet Potatoes, sugar (shapeless). Drink it to cure poison (with 10 seconds of nausea), or right-click another player or mob to disinfect them: cures poison and gives Regeneration for 5 seconds. Either way the bottle is used up and you get the empty glass bottle back. |
+
+### Ingredients and crops
+
+| | Item | Source |
+|:-:|:--|:--|
+| <img src="{{ '/assets/images/mess-hall/foods/raw_space_deer_meat.png' | relative_url }}" alt="Raw Space Deer Meat" width="64" height="64"> | Raw Space Deer Meat | Dropped by Space Deer on the [Forest Planet]({{ ''/guides/hunt-planet/'' | relative_url }}) (cooked if it was on fire). |
+| <img src="{{ '/assets/images/mess-hall/foods/alien_sweet_potato.png' | relative_url }}" alt="Alien Sweet Potato" width="64" height="64"> | Alien Sweet Potato | Grows wild on the Jungle Planet. Plant it on farmland, dirt or a Destiny Hydroponics Tray. |
+| <img src="{{ '/assets/images/mess-hall/foods/sour_tomato.png' | relative_url }}" alt="Sour Tomato" width="64" height="64"> | Sour Tomato | Harvest a fully grown sour tomato crop. |
+| <img src="{{ '/assets/images/mess-hall/foods/sour_tomato_seeds.png' | relative_url }}" alt="Sour Tomato Seeds" width="64" height="64"> | Sour Tomato Seeds | wheat seeds, beetroot seeds, bone meal makes 2 (shapeless); mature crops drop more. Plant on farmland or a hydroponics tray. |
+| <img src="{{ '/assets/images/mess-hall/foods/kiwi_fruit.png' | relative_url }}" alt="Kiwi Fruit" width="64" height="64"> | Kiwi Fruit | Wild Kiwi Fruit Bushes grow on Eden. Right-click a fruiting bush to pick it, and plant the fruit to grow a new bush. Unlike sweet berries, the bush has no thorns. |
+
+**Destiny Hydroponics Tray** (×2): `I D I` / `I W I` where `I` = iron ingot, `D` = dirt and `W` = water bucket. It is always hydrated, so alien sweet potatoes, sour tomatoes and kiwi bushes grow on it without water nearby.
 
 ## Furniture recipes
 
