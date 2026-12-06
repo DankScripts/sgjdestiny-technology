@@ -271,7 +271,7 @@ Both meals are assembled meals: craft them shapeless from a mess tray and three 
 
 | | Item | Source |
 |:-:|:--|:--|
-| <img src="{{ '/assets/images/mess-hall/foods/raw_space_deer_meat.png' | relative_url }}" alt="Raw Space Deer Meat" width="64" height="64"> | Raw Space Deer Meat | Dropped by Space Deer on the [Forest Planet]({{ ''/guides/hunt-planet/'' | relative_url }}) (cooked if it was on fire). |
+| <img src="{{ '/assets/images/mess-hall/foods/raw_space_deer_meat.png' | relative_url }}" alt="Raw Space Deer Meat" width="64" height="64"> | Raw Space Deer Meat | Dropped by Space Deer on the [Forest Planet]({{ '/guides/hunt-planet.html' | relative_url }}) (cooked if it was on fire). |
 | <img src="{{ '/assets/images/mess-hall/foods/alien_sweet_potato.png' | relative_url }}" alt="Alien Sweet Potato" width="64" height="64"> | Alien Sweet Potato | Grows wild on the Jungle Planet. Plant it on farmland, dirt or a Destiny Hydroponics Tray. |
 | <img src="{{ '/assets/images/mess-hall/foods/sour_tomato.png' | relative_url }}" alt="Sour Tomato" width="64" height="64"> | Sour Tomato | Harvest a fully grown sour tomato crop. |
 | <img src="{{ '/assets/images/mess-hall/foods/sour_tomato_seeds.png' | relative_url }}" alt="Sour Tomato Seeds" width="64" height="64"> | Sour Tomato Seeds | wheat seeds, beetroot seeds, bone meal makes 2 (shapeless); mature crops drop more. Plant on farmland or a hydroponics tray. |
