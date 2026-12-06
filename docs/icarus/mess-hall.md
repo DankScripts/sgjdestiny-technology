@@ -67,6 +67,15 @@ Assembled meals are built from mess hall foods the cooks have already made, so t
 
 | <img src="{{ '/assets/images/mess-hall/foods/field_pancake_breakfast_hot.png' | relative_url }}" alt="Hot Pancake Breakfast" width="64" height="64"> <img src="{{ '/assets/images/mess-hall/foods/field_turkey_dinner_hot.png' | relative_url }}" alt="Hot Turkey Dinner" width="64" height="64"> | *Hot meals steam on the tray.* | |
 
+### Sharing a meal
+
+Hold a field meal, sneak and right-click in the air to empty the tray. You get the empty mess tray back plus the meal's individual foods, ready to hand to another player:
+
+- **Assembled meals** give back the three foods they were made from (the Pancake Breakfast gives pancakes, scrambled eggs and 4 bacon).
+- **Cooked meals** give back their cooked parts, for example the Field Chicken Dinner gives cooked chicken, a baked potato, a carrot and bread. Stews lose their mushroom in the pot.
+
+Unpacked foods are **shared portions**. They still fill hunger and saturation, but they give **no buffs**, and their tooltip says so. Shared portions don't count toward a tray's square meal bonus, and shared bowl dishes don't return another bowl because the bowl was already handed back when the meal was made. A hot meal loses its heat when unpacked.
+
 ## Trays
 
 Right-click the top of any solid block with an empty mess tray to set it down. **Sneak-right-click** to set down a cooked field meal or a loaded tray; a normal right-click eats it instead. Right-click a set-down tray with an empty hand to pick it up. It also drops if broken or if the block under it is removed.
@@ -74,7 +83,7 @@ Right-click the top of any solid block with an empty mess tray to set it down. *
 Side dishes and buffet foods can be served onto an empty tray on a table, on the serving ledge or set down on a block. Right-click the tray with the food: each click adds one serving, filling the large compartment first and then the two small ones. Picking up the tray keeps its food, and its tooltip lists what is on it. Eating a loaded tray eats everything on it, gives each food's buffs and returns the empty tray.
 
 {: .note }
-A tray with all three compartments filled is a **square meal** and also gives Regeneration (0:10) and Absorption (1:00).
+A tray with all three compartments filled is a **square meal** and also gives Regeneration (0:10) and Absorption (1:00). Shared portions unpacked from a field meal don't count toward it.
 
 ## Dining furniture
 
