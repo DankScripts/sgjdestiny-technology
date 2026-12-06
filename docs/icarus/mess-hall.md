@@ -26,7 +26,7 @@ Furnish a USAF-style galley and dining hall: cook field meals on trays, stock st
 
 ## Field meals
 
-Every field meal is served on a **Reusable Military Mess Tray**, and the empty tray is returned when you eat it. There are two kinds: cooked meals and assembled meals.
+Every field meal is served on a **Reusable Military Mess Tray**. When you eat a meal, the empty tray goes into your own inventory (it replaces the meal in your hand, or drops at your feet if your inventory is full) so you can reuse it. There are two kinds: cooked meals and assembled meals.
 
 ### Cooked meals
 
