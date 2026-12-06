@@ -32,13 +32,13 @@ Field meals are cooked on a **Reusable Military Mess Tray**:
 2. Cook it in a Field Range, Stockpot or ordinary smoker.
 3. Eat it for its buffs. The empty tray is returned.
 
-| Meal | Craft: Mess Tray + |
-|:--|:--|
-| Field Chicken Dinner | raw chicken, potato, carrot, bread |
-| Field Beef Stew | raw beef, potato, carrot, brown mushroom |
-| Field Fish Dinner | raw cod, potato, dried kelp, carrot |
-| Field Vegetable Stew | beetroot, potato, carrot, brown mushroom |
-| Field Breakfast | egg, raw porkchop, potato, bread |
+| | Meal | Craft: Mess Tray + |
+|:-:|:--|:--|
+| <img src="{{ '/assets/images/mess-hall/foods/field_chicken_dinner.png' | relative_url }}" alt="Field Chicken Dinner" width="64" height="64"> | Field Chicken Dinner | raw chicken, potato, carrot, bread |
+| <img src="{{ '/assets/images/mess-hall/foods/field_beef_stew.png' | relative_url }}" alt="Field Beef Stew" width="64" height="64"> | Field Beef Stew | raw beef, potato, carrot, brown mushroom |
+| <img src="{{ '/assets/images/mess-hall/foods/field_fish_dinner.png' | relative_url }}" alt="Field Fish Dinner" width="64" height="64"> | Field Fish Dinner | raw cod, potato, dried kelp, carrot |
+| <img src="{{ '/assets/images/mess-hall/foods/field_vegetable_stew.png' | relative_url }}" alt="Field Vegetable Stew" width="64" height="64"> | Field Vegetable Stew | beetroot, potato, carrot, brown mushroom |
+| <img src="{{ '/assets/images/mess-hall/foods/field_breakfast.png' | relative_url }}" alt="Field Breakfast" width="64" height="64"> | Field Breakfast | egg, raw porkchop, potato, bread |
 
 ## Trays
 
@@ -112,35 +112,35 @@ Every mess hall food gives buffs, listed in its tooltip. Field meals give the st
 
 All recipes are shapeless. Bowl dishes stack to 16 and return the bowl when eaten.
 
-| Dish | Recipe | Makes |
-|:--|:--|:--|
-| Mashed Potatoes and Gravy | bowl, 2 baked potatoes, milk bucket, brown mushroom | 1 |
-| Green Beans | bowl, 3 dried kelp | 1 |
-| Mac and Cheese | bowl, wheat, egg, milk bucket | 1 |
-| Cornbread | 2 wheat, egg, sugar | 2 |
-| Meatloaf | cooked beef, bread, egg, beetroot | 2 |
-| Fried Chicken | cooked chicken, wheat, egg | 2 |
-| Scrambled Eggs | cook an egg in a smoker, furnace or campfire | 1 |
-| Biscuits and Gravy | bowl, bread, cooked porkchop, milk bucket | 1 |
-| Apple Cobbler | bowl, 2 apples, sugar, wheat | 1 |
-| Chocolate Pudding | bowl, cocoa beans, sugar, milk bucket | 1 |
-| Pancakes | wheat, egg, milk bucket, honey bottle | 2 |
-| SGC Blue Jello | bowl, slime ball, sugar, blue dye | 1 |
+| | Dish | Recipe | Makes |
+|:-:|:--|:--|:--|
+| <img src="{{ '/assets/images/mess-hall/foods/mashed_potatoes_and_gravy.png' | relative_url }}" alt="Mashed Potatoes and Gravy" width="64" height="64"> | Mashed Potatoes and Gravy | bowl, 2 baked potatoes, milk bucket, brown mushroom | 1 |
+| <img src="{{ '/assets/images/mess-hall/foods/green_beans.png' | relative_url }}" alt="Green Beans" width="64" height="64"> | Green Beans | bowl, 3 dried kelp | 1 |
+| <img src="{{ '/assets/images/mess-hall/foods/mac_and_cheese.png' | relative_url }}" alt="Mac and Cheese" width="64" height="64"> | Mac and Cheese | bowl, wheat, egg, milk bucket | 1 |
+| <img src="{{ '/assets/images/mess-hall/foods/cornbread.png' | relative_url }}" alt="Cornbread" width="64" height="64"> | Cornbread | 2 wheat, egg, sugar | 2 |
+| <img src="{{ '/assets/images/mess-hall/foods/meatloaf.png' | relative_url }}" alt="Meatloaf" width="64" height="64"> | Meatloaf | cooked beef, bread, egg, beetroot | 2 |
+| <img src="{{ '/assets/images/mess-hall/foods/fried_chicken.png' | relative_url }}" alt="Fried Chicken" width="64" height="64"> | Fried Chicken | cooked chicken, wheat, egg | 2 |
+| <img src="{{ '/assets/images/mess-hall/foods/scrambled_eggs.png' | relative_url }}" alt="Scrambled Eggs" width="64" height="64"> | Scrambled Eggs | cook an egg in a smoker, furnace or campfire | 1 |
+| <img src="{{ '/assets/images/mess-hall/foods/biscuits_and_gravy.png' | relative_url }}" alt="Biscuits and Gravy" width="64" height="64"> | Biscuits and Gravy | bowl, bread, cooked porkchop, milk bucket | 1 |
+| <img src="{{ '/assets/images/mess-hall/foods/apple_cobbler.png' | relative_url }}" alt="Apple Cobbler" width="64" height="64"> | Apple Cobbler | bowl, 2 apples, sugar, wheat | 1 |
+| <img src="{{ '/assets/images/mess-hall/foods/chocolate_pudding.png' | relative_url }}" alt="Chocolate Pudding" width="64" height="64"> | Chocolate Pudding | bowl, cocoa beans, sugar, milk bucket | 1 |
+| <img src="{{ '/assets/images/mess-hall/foods/pancakes.png' | relative_url }}" alt="Pancakes" width="64" height="64"> | Pancakes | wheat, egg, milk bucket, honey bottle | 2 |
+| <img src="{{ '/assets/images/mess-hall/foods/blue_jello.png' | relative_url }}" alt="SGC Blue Jello" width="64" height="64"> | SGC Blue Jello | bowl, slime ball, sugar, blue dye | 1 |
 
 ## Buffet foods
 
 All recipes are shapeless.
 
-| Food | Recipe | Makes |
-|:--|:--|:--|
-| Chicken on a Stick | stick, cooked chicken | 2 |
-| BBQ Ribs | 2 cooked porkchops, sugar, beetroot | 2 |
-| Turkey Leg | cooked chicken, bone | 1 |
-| Corn on the Cob | 2 wheat, yellow dye | 2 |
-| Hot Dog | bread, cooked porkchop | 2 |
-| Cheeseburger | bread, cooked beef, dried kelp, milk bucket | 2 |
-| Pizza Slice | bread, beetroot, cooked porkchop, milk bucket | 4 |
-| Dinner Roll | 2 wheat, milk bucket | 4 |
+| | Food | Recipe | Makes |
+|:-:|:--|:--|:--|
+| <img src="{{ '/assets/images/mess-hall/foods/chicken_on_a_stick.png' | relative_url }}" alt="Chicken on a Stick" width="64" height="64"> | Chicken on a Stick | stick, cooked chicken | 2 |
+| <img src="{{ '/assets/images/mess-hall/foods/bbq_ribs.png' | relative_url }}" alt="BBQ Ribs" width="64" height="64"> | BBQ Ribs | 2 cooked porkchops, sugar, beetroot | 2 |
+| <img src="{{ '/assets/images/mess-hall/foods/turkey_leg.png' | relative_url }}" alt="Turkey Leg" width="64" height="64"> | Turkey Leg | cooked chicken, bone | 1 |
+| <img src="{{ '/assets/images/mess-hall/foods/corn_on_the_cob.png' | relative_url }}" alt="Corn on the Cob" width="64" height="64"> | Corn on the Cob | 2 wheat, yellow dye | 2 |
+| <img src="{{ '/assets/images/mess-hall/foods/hot_dog.png' | relative_url }}" alt="Hot Dog" width="64" height="64"> | Hot Dog | bread, cooked porkchop | 2 |
+| <img src="{{ '/assets/images/mess-hall/foods/cheeseburger.png' | relative_url }}" alt="Cheeseburger" width="64" height="64"> | Cheeseburger | bread, cooked beef, dried kelp, milk bucket | 2 |
+| <img src="{{ '/assets/images/mess-hall/foods/pizza_slice.png' | relative_url }}" alt="Pizza Slice" width="64" height="64"> | Pizza Slice | bread, beetroot, cooked porkchop, milk bucket | 4 |
+| <img src="{{ '/assets/images/mess-hall/foods/dinner_roll.png' | relative_url }}" alt="Dinner Roll" width="64" height="64"> | Dinner Roll | 2 wheat, milk bucket | 4 |
 
 ## Furniture recipes
 
