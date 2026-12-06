@@ -29,6 +29,7 @@ This guide covers Destiny Technology **1.0.0-beta.2**. Features and requirements
 | Craft the addon equipment | [Crafting recipes]({{ '/recipes.html' | relative_url }}) |
 | Set the Kino limit for a server | [Configuration]({{ '/configuration.html' | relative_url }}) |
 | Fix a problem | [Troubleshooting]({{ '/troubleshooting.html' | relative_url }}) |
+| Explore the in-development Icarus Base, F-302 and mess hall | [Icarus Base]({{ '/icarus.html' | relative_url }}) |
 
 ## What the addon includes
 
@@ -41,6 +42,7 @@ This guide covers Destiny Technology **1.0.0-beta.2**. Features and requirements
 - Ship life support, environmental suits, air scrubbers, water and oxygen storage, and a control interface.
 - An eight-stop elevator and a shuttle with a Destiny–Eden route.
 - Destiny-route destinations, Water Planet hazards, and Jungle Planet exploration with Squiggler predators.
+- **In development (NeoForge 1.21.1):** Icarus Base on P4X-351 with nine-chevron dialing to *Destiny*, the F-302 Interceptor and ground support equipment, hangar lighting, and a mess hall with buff-giving food.
 
 {: .note }
 JEI is recommended in-game to check the recipes available in your installed version and modpack. See [Crafting recipes]({{ '/recipes.html' | relative_url }}) for examples.
