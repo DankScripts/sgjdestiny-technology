@@ -16,7 +16,7 @@ Furnish a USAF-style galley and dining hall: cook field meals on trays, stock st
 
 | Block | Use |
 |:--|:--|
-| Mess Hall Field Range | Works like a smoker: cooks uncooked field meals and other food. |
+| Mess Hall Field Range | Works like a smoker: cooks uncooked field meals, heats assembled meals into hot meals, and cooks other food. |
 | Mess Hall Stockpot | Works like a smoker, same as the Field Range. |
 | Mess Hall Pantry | Barrel-style storage. |
 | Mess Hall Preparation Counter | Barrel-style storage. |
@@ -26,7 +26,11 @@ Furnish a USAF-style galley and dining hall: cook field meals on trays, stock st
 
 ## Field meals
 
-Field meals are cooked on a **Reusable Military Mess Tray**:
+Every field meal is served on a **Reusable Military Mess Tray**, and the empty tray is returned when you eat it. There are two kinds: cooked meals and assembled meals.
+
+### Cooked meals
+
+Cooked meals start from raw ingredients:
 
 1. Craft an uncooked meal (shapeless) from a mess tray and its raw ingredients.
 2. Cook it in a Field Range, Stockpot or ordinary smoker.
@@ -39,6 +43,29 @@ Field meals are cooked on a **Reusable Military Mess Tray**:
 | <img src="{{ '/assets/images/mess-hall/foods/field_fish_dinner.png' | relative_url }}" alt="Field Fish Dinner" width="64" height="64"> | Field Fish Dinner | raw cod, potato, dried kelp, carrot |
 | <img src="{{ '/assets/images/mess-hall/foods/field_vegetable_stew.png' | relative_url }}" alt="Field Vegetable Stew" width="64" height="64"> | Field Vegetable Stew | beetroot, potato, carrot, brown mushroom |
 | <img src="{{ '/assets/images/mess-hall/foods/field_breakfast.png' | relative_url }}" alt="Field Breakfast" width="64" height="64"> | Field Breakfast | egg, raw porkchop, potato, bread |
+
+### Assembled meals
+
+Assembled meals are built from mess hall foods the cooks have already made, so they are ready to eat straight from the crafting grid. Craft them shapelessly from a mess tray and the three foods listed. Bowls from bowl sides are handed back.
+
+**Hot meals:** put an assembled meal in a Field Range, Stockpot or smoker to heat it. It becomes a steaming **Hot** meal that also gives **Health Boost 3:00 and Regeneration 0:10** on top of its normal buffs. Heated meals stack separately from cold ones.
+
+| | Meal | Craft: Mess Tray + |
+|:-:|:--|:--|
+| <img src="{{ '/assets/images/mess-hall/foods/field_meatloaf_dinner.png' | relative_url }}" alt="Meatloaf Dinner" width="64" height="64"> | Meatloaf Dinner | Meatloaf, Mashed Potatoes and Gravy, Green Beans |
+| <img src="{{ '/assets/images/mess-hall/foods/field_fried_chicken_dinner.png' | relative_url }}" alt="Fried Chicken Dinner" width="64" height="64"> | Fried Chicken Dinner | Fried Chicken, Mac and Cheese, Cornbread |
+| <img src="{{ '/assets/images/mess-hall/foods/field_bbq_rib_plate.png' | relative_url }}" alt="BBQ Rib Plate" width="64" height="64"> | BBQ Rib Plate | BBQ Ribs, Corn on the Cob, Cornbread |
+| <img src="{{ '/assets/images/mess-hall/foods/field_turkey_dinner.png' | relative_url }}" alt="Turkey Dinner" width="64" height="64"> | Turkey Dinner | Turkey Leg, Mashed Potatoes and Gravy, Green Beans |
+| <img src="{{ '/assets/images/mess-hall/foods/field_biscuits_and_gravy_breakfast.png' | relative_url }}" alt="Biscuits and Gravy Breakfast" width="64" height="64"> | Biscuits and Gravy Breakfast | Biscuits and Gravy, Scrambled Eggs, Apple Cobbler |
+| <img src="{{ '/assets/images/mess-hall/foods/field_cheeseburger_plate.png' | relative_url }}" alt="Cheeseburger Plate" width="64" height="64"> | Cheeseburger Plate | Cheeseburger, Corn on the Cob, Chocolate Pudding |
+| <img src="{{ '/assets/images/mess-hall/foods/field_hot_dog_plate.png' | relative_url }}" alt="Hot Dog Plate" width="64" height="64"> | Hot Dog Plate | Hot Dog, Mac and Cheese, Green Beans |
+| <img src="{{ '/assets/images/mess-hall/foods/field_pizza_plate.png' | relative_url }}" alt="Pizza Plate" width="64" height="64"> | Pizza Plate | Pizza Slice, Green Beans, SGC Blue Jello |
+| <img src="{{ '/assets/images/mess-hall/foods/field_sgc_special.png' | relative_url }}" alt="SGC Commissary Special" width="64" height="64"> | SGC Commissary Special | Chicken on a Stick, Mac and Cheese, SGC Blue Jello |
+| <img src="{{ '/assets/images/mess-hall/foods/field_pancake_breakfast.png' | relative_url }}" alt="Pancake Breakfast" width="64" height="64"> | Pancake Breakfast | Pancakes, Scrambled Eggs, 4 Bacon |
+| <img src="{{ '/assets/images/mess-hall/foods/field_catfish_dinner.png' | relative_url }}" alt="Fried Catfish Dinner" width="64" height="64"> | Fried Catfish Dinner | Fried Catfish, Baked Beans, Cornbread |
+| <img src="{{ '/assets/images/mess-hall/foods/field_tilapia_dinner.png' | relative_url }}" alt="Baked Tilapia Dinner" width="64" height="64"> | Baked Tilapia Dinner | Baked Tilapia, Glazed Carrots, Mashed Potatoes and Gravy |
+
+| <img src="{{ '/assets/images/mess-hall/foods/field_pancake_breakfast_hot.png' | relative_url }}" alt="Hot Pancake Breakfast" width="64" height="64"> <img src="{{ '/assets/images/mess-hall/foods/field_turkey_dinner_hot.png' | relative_url }}" alt="Hot Turkey Dinner" width="64" height="64"> | *Hot meals steam on the tray.* | |
 
 ## Trays
 
@@ -87,6 +114,19 @@ Every mess hall food gives buffs, listed in its tooltip. Field meals give the st
 | Field Breakfast | Speed 3:00, Haste 3:00 |
 | Field Fish Dinner | Water Breathing 3:00, Regeneration 0:10 |
 | Field Vegetable Stew | Health Boost 3:00, Regeneration 0:10 |
+| Meatloaf Dinner | Resistance 3:00, Absorption 3:00 |
+| Fried Chicken Dinner | Strength 3:00, Regeneration 0:10 |
+| BBQ Rib Plate | Strength 3:00, Resistance 1:30 |
+| Turkey Dinner | Absorption 3:00, Regeneration 0:20 |
+| Biscuits and Gravy Breakfast | Resistance 3:00, Haste 3:00 |
+| Cheeseburger Plate | Absorption 3:00, Strength 1:30 |
+| Hot Dog Plate | Speed 3:00, Haste 1:30 |
+| Pizza Plate | Haste 3:00, Night Vision 3:00 |
+| SGC Commissary Special | Speed 3:00, Jump Boost 3:00, Resistance 1:30 |
+| Pancake Breakfast | Speed 3:00, Absorption 1:30 |
+| Fried Catfish Dinner | Water Breathing 3:00, Strength 1:30 |
+| Baked Tilapia Dinner | Dolphin's Grace 3:00, Water Breathing 3:00 |
+| Any **Hot** assembled meal | + Health Boost 3:00, Regeneration 0:10 |
 | Mashed Potatoes and Gravy | Absorption 1:30 |
 | Green Beans | Regeneration 0:08 |
 | Mac and Cheese | Absorption 1:00 |
@@ -99,6 +139,10 @@ Every mess hall food gives buffs, listed in its tooltip. Field meals give the st
 | Chocolate Pudding | Speed 0:45 |
 | Pancakes | Speed 1:30 |
 | SGC Blue Jello | Speed 1:00, Jump Boost 1:00 |
+| Glazed Carrots | Night Vision 1:30 |
+| Baked Beans | Absorption 0:45 |
+| Fried Catfish | Water Breathing 1:00 |
+| Baked Tilapia | Dolphin's Grace 0:45 |
 | Chicken on a Stick | Resistance 0:15 |
 | BBQ Ribs | Strength 0:20 |
 | Turkey Leg | Regeneration 0:05 |
@@ -107,6 +151,7 @@ Every mess hall food gives buffs, listed in its tooltip. Field meals give the st
 | Cheeseburger | Absorption 0:30 |
 | Pizza Slice | Haste 0:30 |
 | Dinner Roll | Regeneration 0:03 |
+| Bacon | Haste 0:15 |
 
 ## Side dishes
 
@@ -126,6 +171,10 @@ All recipes are shapeless. Bowl dishes stack to 16 and return the bowl when eate
 | <img src="{{ '/assets/images/mess-hall/foods/chocolate_pudding.png' | relative_url }}" alt="Chocolate Pudding" width="64" height="64"> | Chocolate Pudding | bowl, cocoa beans, sugar, milk bucket | 1 |
 | <img src="{{ '/assets/images/mess-hall/foods/pancakes.png' | relative_url }}" alt="Pancakes" width="64" height="64"> | Pancakes | wheat, egg, milk bucket, honey bottle | 2 |
 | <img src="{{ '/assets/images/mess-hall/foods/blue_jello.png' | relative_url }}" alt="SGC Blue Jello" width="64" height="64"> | SGC Blue Jello | bowl, slime ball, sugar, blue dye | 1 |
+| <img src="{{ '/assets/images/mess-hall/foods/glazed_carrots.png' | relative_url }}" alt="Glazed Carrots" width="64" height="64"> | Glazed Carrots | bowl, 2 carrots, sugar | 1 |
+| <img src="{{ '/assets/images/mess-hall/foods/baked_beans.png' | relative_url }}" alt="Baked Beans" width="64" height="64"> | Baked Beans | bowl, 2 pumpkin seeds, beetroot, sugar | 1 |
+| <img src="{{ '/assets/images/mess-hall/foods/fried_catfish.png' | relative_url }}" alt="Fried Catfish" width="64" height="64"> | Fried Catfish | cooked cod, wheat, egg | 2 |
+| <img src="{{ '/assets/images/mess-hall/foods/baked_tilapia.png' | relative_url }}" alt="Baked Tilapia" width="64" height="64"> | Baked Tilapia | cooked cod, 2 dried kelp | 2 |
 
 ## Buffet foods
 
@@ -141,6 +190,7 @@ All recipes are shapeless.
 | <img src="{{ '/assets/images/mess-hall/foods/cheeseburger.png' | relative_url }}" alt="Cheeseburger" width="64" height="64"> | Cheeseburger | bread, cooked beef, dried kelp, milk bucket | 2 |
 | <img src="{{ '/assets/images/mess-hall/foods/pizza_slice.png' | relative_url }}" alt="Pizza Slice" width="64" height="64"> | Pizza Slice | bread, beetroot, cooked porkchop, milk bucket | 4 |
 | <img src="{{ '/assets/images/mess-hall/foods/dinner_roll.png' | relative_url }}" alt="Dinner Roll" width="64" height="64"> | Dinner Roll | 2 wheat, milk bucket | 4 |
+| <img src="{{ '/assets/images/mess-hall/foods/bacon.png' | relative_url }}" alt="Bacon" width="64" height="64"> | Bacon | cooked porkchop | 4 |
 
 ## Furniture recipes
 
