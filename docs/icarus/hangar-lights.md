@@ -12,6 +12,12 @@ In development. Available only in the NeoForge 1.21.1 development builds.
 
 The **Hanging Linear Hangar Light** and **Hangar Wall Floodlight** are always on and give the maximum block light, 15. They are in the Destiny Technology creative tab and the vanilla Functional Blocks tab.
 
+| Hanging Linear Hangar Light | Hangar Wall Floodlight |
+|:-:|:-:|
+| <img src="{{ '/assets/images/icarus/hangar_high_bay.png' | relative_url }}" alt="Hanging Linear Hangar Light item model" width="128" height="128"> | <img src="{{ '/assets/images/icarus/hangar_wall_floodlight.png' | relative_url }}" alt="Hangar Wall Floodlight item model" width="128" height="128"> |
+
+The hanging-light item preview shows the fixture; the installed assembly includes the ceiling mount and poles.
+
 ## Hanging Linear Hangar Light
 
 Place it against the underside of a solid ceiling. One item installs a ceiling mount, five pole sections and a lamp seven blocks below the ceiling, plus two invisible, non-colliding light sources below the lamp.

@@ -12,6 +12,12 @@ In development. Available only in the NeoForge 1.21.1 development builds.
 
 Air Force ground equipment moves F-302s around the hangar and re-arms them. Place each vehicle by using its item on the top of a block. Middle-clicking (pick block) a vehicle in creative keeps its stored ammunition.
 
+| Aircraft Tow Tug | F-302 Missile Trolley | Railgun Ammunition Cart |
+|:-:|:-:|:-:|
+| <img src="{{ '/assets/images/icarus/aircraft_tug.png' | relative_url }}" alt="Aircraft Tow Tug item model" width="128" height="128"> | <img src="{{ '/assets/images/icarus/missile_cart.png' | relative_url }}" alt="F-302 Missile Trolley item model" width="128" height="128"> | <img src="{{ '/assets/images/icarus/ammo_cart.png' | relative_url }}" alt="Railgun Ammunition Cart item model" width="128" height="128"> |
+
+These inventory models are simplified; the placed vehicles show additional details and visible loads.
+
 ## Aircraft Tow Tug
 
 Right-click the tug to drive it.

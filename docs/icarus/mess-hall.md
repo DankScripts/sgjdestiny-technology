@@ -14,15 +14,17 @@ Furnish a USAF-style galley and dining hall: cook field meals on trays, stock st
 
 ## Kitchen equipment
 
-| Block | Use |
-|:--|:--|
-| Mess Hall Field Range | Works like a smoker: cooks uncooked field meals, heats assembled meals into hot meals, and cooks other food. |
-| Mess Hall Stockpot | Works like a smoker, same as the Field Range. |
-| Mess Hall Pantry | Barrel-style storage. |
-| Mess Hall Preparation Counter | Barrel-style storage. |
-| Mess Hall Dish Rack | Barrel-style storage. |
-| Mess Hall Serving Counter | Barrel-style storage with two pans under a glass canopy. Right-click with an empty hand to take one serving of the first food stored; sneak-right-click to open the storage. While it holds food, steam rises from its pans and two white heat lamps light them. |
-| Mess Hall Steam Table | Four-section hot-food bar (see below). |
+| | Block | Use |
+|:-:|:--|:--|
+| <img src="{{ '/assets/images/icarus/mess_hall_stove.png' | relative_url }}" alt="Mess Hall Field Range item model" width="96" height="96"> | Mess Hall Field Range | Works like a smoker: cooks uncooked field meals, heats assembled meals into hot meals, and cooks other food. |
+| <img src="{{ '/assets/images/icarus/mess_hall_cooking_pot.png' | relative_url }}" alt="Mess Hall Stockpot item model" width="96" height="96"> | Mess Hall Stockpot | Works like a smoker, same as the Field Range. |
+| <img src="{{ '/assets/images/icarus/mess_hall_pantry.png' | relative_url }}" alt="Mess Hall Pantry item model" width="96" height="96"> | Mess Hall Pantry | Barrel-style storage. |
+| <img src="{{ '/assets/images/icarus/mess_hall_prep_counter.png' | relative_url }}" alt="Mess Hall Preparation Counter item model" width="96" height="96"> | Mess Hall Preparation Counter | Barrel-style storage. |
+| <img src="{{ '/assets/images/icarus/mess_hall_dish_rack.png' | relative_url }}" alt="Mess Hall Dish Rack item model" width="96" height="96"> | Mess Hall Dish Rack | Barrel-style storage. |
+| <img src="{{ '/assets/images/icarus/mess_hall_serving_counter.png' | relative_url }}" alt="Mess Hall Serving Counter item model" width="96" height="96"> | Mess Hall Serving Counter | Barrel-style storage with two pans under a glass canopy. Right-click with an empty hand to take one serving of the first food stored; sneak-right-click to open the storage. While it holds food, steam rises from its pans and two white heat lamps light them. |
+| <img src="{{ '/assets/images/icarus/mess_food_warmer.png' | relative_url }}" alt="Mess Hall Steam Table item model" width="96" height="96"> | Mess Hall Steam Table | Four-section hot-food bar (see below). |
+
+The steam-table preview shows one section; placing the item creates the full four-section assembly.
 
 ## Field meals
 
@@ -93,6 +95,8 @@ Unpacked foods are **shared portions**. They still fill hunger and saturation, b
 
 ## Trays
 
+<img src="{{ '/assets/images/icarus/mess_tray.png' | relative_url }}" alt="Reusable Military Mess Tray item model" width="128" height="128">
+
 Right-click the top of any solid block with an empty mess tray to set it down. **Sneak-right-click** to set down a cooked field meal or a loaded tray; a normal right-click eats it instead. Right-click a set-down tray with an empty hand to pick it up. It also drops if broken or if the block under it is removed.
 
 Side dishes and buffet foods can be served onto an empty tray on a table, on the serving ledge or set down on a block. Right-click the tray with the food: each click adds one serving, filling the large compartment first and then the two small ones. Picking up the tray keeps its food, and its tooltip lists what is on it. Eating a loaded tray eats everything on it, gives each food's buffs and returns the empty tray.
@@ -102,6 +106,10 @@ A tray with all three compartments filled is a **square meal** and also gives Re
 
 ## Dining furniture
 
+| Mess Hall Table | Mess Hall Bench | Mess Hall Serving Ledge |
+|:-:|:-:|:-:|
+| <img src="{{ '/assets/images/icarus/mess_table.png' | relative_url }}" alt="Mess Hall Table item model" width="128" height="128"> | <img src="{{ '/assets/images/icarus/mess_bench.png' | relative_url }}" alt="Mess Hall Bench item model" width="128" height="128"> | <img src="{{ '/assets/images/icarus/mess_serving_ledge.png' | relative_url }}" alt="Mess Hall Serving Ledge item model" width="128" height="128"> |
+
 **Mess Hall Table.** One item places a five-block-long tabletop with two pedestal supports; leave all five spaces clear. Each table has ten place settings, two per block. Right-click the appropriate half with an edible item or a mess tray to set it down; right-click with an empty main hand to take it back. Contents are saved with the world and drop when the table is removed.
 
 **Mess Hall Bench.** Place bench sections alongside a table, facing it. Each section seats one player: right-click to sit and use the normal dismount key to stand. Meals can be eaten while seated.
@@ -109,6 +117,10 @@ A tray with all three compartments filled is a **square meal** and also gives Re
 **Mess Hall Serving Ledge.** A one-block-deep, three-block-wide stainless ledge whose top is flush with the top of the wall block it is attached to. Click a wall to place it: there must be room for all three sections and at least one solid wall block behind it. Each section holds one edible item or tray, like a table setting. Removing any section, or the last wall support, removes the ledge and drops its contents.
 
 ## Buffet
+
+<img src="{{ '/assets/images/icarus/mess_buffet.png' | relative_url }}" alt="Mess Hall Buffet item model" width="128" height="128">
+
+The item preview shows the base; the placed buffet also has a sneeze guard.
 
 Each **Mess Hall Buffet** section is two blocks tall and needs an empty block above it. Line sections up for a longer serving line. Each section has its own stock, shown in its two pans.
 
@@ -277,6 +289,8 @@ Both meals are assembled meals: craft them shapeless from a mess tray and three 
 | <img src="{{ '/assets/images/mess-hall/foods/sour_tomato_seeds.png' | relative_url }}" alt="Sour Tomato Seeds" width="64" height="64"> | Sour Tomato Seeds | wheat seeds, beetroot seeds, bone meal makes 2 (shapeless); mature crops drop more. Plant on farmland or a hydroponics tray. |
 | <img src="{{ '/assets/images/mess-hall/foods/kiwi_fruit.png' | relative_url }}" alt="Kiwi Fruit" width="64" height="64"> | Kiwi Fruit | Wild Kiwi Fruit Bushes grow on Eden. Right-click a fruiting bush to pick it, and plant the fruit to grow a new bush. Unlike sweet berries, the bush has no thorns. |
 
+<img src="{{ '/assets/images/icarus/destiny_hydroponics_tray.png' | relative_url }}" alt="Destiny Hydroponics Tray item model" width="128" height="128">
+
 **Destiny Hydroponics Tray** (×2): `I D I` / `I W I` where `I` = iron ingot, `D` = dirt and `W` = water bucket. It is always hydrated, so alien sweet potatoes, sour tomatoes and kiwi bushes grow on it without water nearby.
 
 ## Furniture recipes
@@ -297,3 +311,6 @@ Both meals are assembled meals: craft them shapeless from a mess tray and three 
 | Mess Hall Dish Rack | `I I I` / `I`, bowl, `I` / `I _ I` |
 | Mess Hall Pantry | `I I I` / `I`, barrel, `I` / `I _ I` |
 | Mess Hall Serving Counter | `I I I` / `I`, barrel, `I` / `I _ I` |
+
+{: .warning }
+In dev.59 the Pantry and Serving Counter have the same crafting pattern. A standard crafting table cannot distinguish the two recipes; use the creative tab for the item you cannot obtain until the conflict is fixed.
