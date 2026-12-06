@@ -50,7 +50,9 @@ Ordinary cart items start empty; picked vehicles can retain their stock.
 
 | F-302 Reload Missile | Railgun Ammunition Box |
 |:-:|:-:|
-| <img src="{{ '/assets/images/icarus/f302_reload_missile.png' | relative_url }}" alt="Single F-302 Reload Missile" width="128" height="128"> | <img src="{{ '/assets/images/icarus/f302_ammo_box.png' | relative_url }}" alt="Railgun Ammunition Box item model" width="128" height="128"> |
+| <img src="{{ '/assets/images/icarus/f302_reload_missile.png' | relative_url }}" alt="Single F-302 Reload Missile" width="128" height="128"> | <img src="{{ '/assets/images/icarus/f302_ammo_box_dev61.png' | relative_url }}" alt="Railgun Ammunition Box item model in dev.61" width="128" height="128"> |
+
+The ammunition box item matches the cart's visible load in dev.61. Older builds use a different item model.
 
 | Cart | Load with | Capacity |
 |:--|:--|:--|
