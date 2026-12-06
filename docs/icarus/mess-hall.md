@@ -43,6 +43,12 @@ Cooked meals start from raw ingredients:
 | <img src="{{ '/assets/images/mess-hall/foods/field_fish_dinner.png' | relative_url }}" alt="Field Fish Dinner" width="64" height="64"> | Field Fish Dinner | raw cod, potato, dried kelp, carrot |
 | <img src="{{ '/assets/images/mess-hall/foods/field_vegetable_stew.png' | relative_url }}" alt="Field Vegetable Stew" width="64" height="64"> | Field Vegetable Stew | beetroot, potato, carrot, brown mushroom |
 | <img src="{{ '/assets/images/mess-hall/foods/field_breakfast.png' | relative_url }}" alt="Field Breakfast" width="64" height="64"> | Field Breakfast | egg, raw porkchop, potato, bread |
+| <img src="{{ '/assets/images/mess-hall/foods/field_steak_and_eggs.png' | relative_url }}" alt="Field Steak and Eggs" width="64" height="64"> | Field Steak and Eggs | egg, raw beef, potato, bread |
+| <img src="{{ '/assets/images/mess-hall/foods/field_chicken_breakfast.png' | relative_url }}" alt="Field Chicken Breakfast" width="64" height="64"> | Field Chicken Breakfast | egg, raw chicken, potato, bread |
+| <img src="{{ '/assets/images/mess-hall/foods/field_mutton_breakfast.png' | relative_url }}" alt="Field Mutton Breakfast" width="64" height="64"> | Field Mutton Breakfast | egg, raw mutton, potato, bread |
+| <img src="{{ '/assets/images/mess-hall/foods/field_rabbit_breakfast.png' | relative_url }}" alt="Field Rabbit Breakfast" width="64" height="64"> | Field Rabbit Breakfast | egg, raw rabbit, potato, bread |
+| <img src="{{ '/assets/images/mess-hall/foods/field_salmon_breakfast.png' | relative_url }}" alt="Field Salmon Breakfast" width="64" height="64"> | Field Salmon Breakfast | egg, raw salmon, potato, bread |
+| <img src="{{ '/assets/images/mess-hall/foods/field_sweet_breakfast.png' | relative_url }}" alt="Field Sweet Breakfast" width="64" height="64"> | Field Sweet Breakfast | egg, wheat, sugar, sweet berries |
 
 The raw porkchop in the Field Breakfast is the vanilla porkchop dropped by pigs. When cooked, the breakfast is served with sausage links.
 
@@ -69,6 +75,10 @@ Assembled meals are built from mess hall foods the cooks have already made, so t
 | <img src="{{ '/assets/images/mess-hall/foods/field_grilled_pork_chop_dinner.png' | relative_url }}" alt="Grilled Pork Chop Dinner" width="64" height="64"> | Grilled Pork Chop Dinner | Grilled Pork Chop, Mashed Potatoes and Gravy, Glazed Carrots |
 | <img src="{{ '/assets/images/mess-hall/foods/field_smothered_pork_chop_dinner.png' | relative_url }}" alt="Smothered Pork Chop Dinner" width="64" height="64"> | Smothered Pork Chop Dinner | Smothered Pork Chop, Mac and Cheese, Green Beans |
 | <img src="{{ '/assets/images/mess-hall/foods/field_breaded_pork_chop_dinner.png' | relative_url }}" alt="Breaded Pork Chop Dinner" width="64" height="64"> | Breaded Pork Chop Dinner | Breaded Pork Chop, Baked Beans, Apple Cobbler |
+| <img src="{{ '/assets/images/mess-hall/foods/field_sausage_pancake_breakfast.png' | relative_url }}" alt="Sausage and Pancake Breakfast" width="64" height="64"> | Sausage and Pancake Breakfast | Pancakes, Scrambled Eggs, 3 Sausage Links |
+| <img src="{{ '/assets/images/mess-hall/foods/field_country_breakfast.png' | relative_url }}" alt="Country Breakfast" width="64" height="64"> | Country Breakfast | Biscuits and Gravy, Scrambled Eggs, 3 Sausage Links |
+| <img src="{{ '/assets/images/mess-hall/foods/field_pork_chop_and_eggs.png' | relative_url }}" alt="Pork Chop and Eggs" width="64" height="64"> | Pork Chop and Eggs | Grilled Pork Chop, Scrambled Eggs, Cornbread |
+| <img src="{{ '/assets/images/mess-hall/foods/field_hearty_breakfast.png' | relative_url }}" alt="Hearty Breakfast" width="64" height="64"> | Hearty Breakfast | Scrambled Eggs, 4 Bacon, 3 Sausage Links |
 
 | <img src="{{ '/assets/images/mess-hall/foods/field_pancake_breakfast_hot.png' | relative_url }}" alt="Hot Pancake Breakfast" width="64" height="64"> <img src="{{ '/assets/images/mess-hall/foods/field_turkey_dinner_hot.png' | relative_url }}" alt="Hot Turkey Dinner" width="64" height="64"> | *Hot meals steam on the tray.* | |
 
@@ -77,7 +87,7 @@ Assembled meals are built from mess hall foods the cooks have already made, so t
 Hold a field meal, sneak and right-click in the air to empty the tray. You get the empty mess tray back plus the meal's individual foods, ready to hand to another player:
 
 - **Assembled meals** give back the three foods they were made from (the Pancake Breakfast gives pancakes, scrambled eggs and 4 bacon).
-- **Cooked meals** give back their cooked parts, for example the Field Chicken Dinner gives cooked chicken, a baked potato, a carrot and bread, and the Field Breakfast gives scrambled eggs, 3 sausage links, a baked potato and bread. Stews lose their mushroom in the pot.
+- **Cooked meals** give back their cooked parts, for example the Field Chicken Dinner gives cooked chicken, a baked potato, a carrot and bread, and the Field Breakfast gives scrambled eggs, 3 sausage links, a baked potato and bread. The other field breakfasts give scrambled eggs, their cooked meat or fish, a baked potato and bread; the Field Sweet Breakfast gives scrambled eggs, bread and sweet berries. Stews lose their mushroom in the pot.
 
 Unpacked foods are **shared portions**. They still fill hunger and saturation, but they give **no buffs**, and their tooltip says so. Shared portions don't count toward a tray's square meal bonus, and shared bowl dishes don't return another bowl because the bowl was already handed back when the meal was made. A hot meal loses its heat when unpacked.
 
@@ -126,6 +136,12 @@ Every mess hall food gives buffs, listed in its tooltip. Field meals give the st
 | Field Chicken Dinner | Regeneration 0:15, Absorption 3:00 |
 | Field Beef Stew | Resistance 3:00, Regeneration 0:10 |
 | Field Breakfast | Speed 3:00, Haste 3:00 |
+| Field Steak and Eggs | Strength 3:00, Resistance 3:00 |
+| Field Chicken Breakfast | Slow Falling 3:00, Regeneration 0:10 |
+| Field Mutton Breakfast | Health Boost 3:00, Haste 3:00 |
+| Field Rabbit Breakfast | Jump Boost 3:00, Speed 3:00 |
+| Field Salmon Breakfast | Water Breathing 3:00, Night Vision 3:00 |
+| Field Sweet Breakfast | Speed 3:00, Luck 3:00 |
 | Field Fish Dinner | Water Breathing 3:00, Regeneration 0:10 |
 | Field Vegetable Stew | Health Boost 3:00, Regeneration 0:10 |
 | Meatloaf Dinner | Resistance 3:00, Absorption 3:00 |
@@ -143,6 +159,10 @@ Every mess hall food gives buffs, listed in its tooltip. Field meals give the st
 | Grilled Pork Chop Dinner | Resistance 3:00, Regeneration 0:10 |
 | Smothered Pork Chop Dinner | Absorption 3:00, Resistance 1:30 |
 | Breaded Pork Chop Dinner | Strength 3:00, Speed 1:30 |
+| Sausage and Pancake Breakfast | Speed 3:00, Haste 1:30 |
+| Country Breakfast | Resistance 3:00, Absorption 1:30 |
+| Pork Chop and Eggs | Strength 3:00, Resistance 1:30 |
+| Hearty Breakfast | Haste 3:00, Strength 1:30 |
 | Any **Hot** assembled meal | + Health Boost 3:00, Regeneration 0:10 |
 | Mashed Potatoes and Gravy | Absorption 1:30 |
 | Green Beans | Regeneration 0:08 |
