@@ -80,3 +80,7 @@ The Stargate Journey Crystallizer can also produce a Destiny DHD from:
 | Boots | `I I / C C` | Iron and copper ingots |
 
 JEI remains the easiest way to view the exact shaped grid in game.
+
+## Naquadah copper lamps
+
+In dev.60, convert one Stargate Journey oxidized or weathered naquadah copper lamp into its always-lit version by crafting the lamp on its own. For the matching corner lamp, craft the same lamp with one iron nugget (shapeless). In dev.59 the corner and always-lit recipes for each oxidation stage conflict.

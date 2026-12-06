@@ -310,7 +310,7 @@ Both meals are assembled meals: craft them shapeless from a mess tray and three 
 | Mess Hall Preparation Counter | `I I I` / `I`, crafting table, `I` / `I _ I` |
 | Mess Hall Dish Rack | `I I I` / `I`, bowl, `I` / `I _ I` |
 | Mess Hall Pantry | `I I I` / `I`, barrel, `I` / `I _ I` |
-| Mess Hall Serving Counter | `I I I` / `I`, barrel, `I` / `I _ I` |
+| Mess Hall Serving Counter (dev.60+) | glass pane, `I`, glass pane / `I`, barrel, `I` / `I _ I` |
 
 {: .warning }
-In dev.59 the Pantry and Serving Counter have the same crafting pattern. A standard crafting table cannot distinguish the two recipes; use the creative tab for the item you cannot obtain until the conflict is fixed.
+In dev.59 the Serving Counter instead uses the Pantry's pattern. A standard crafting table cannot distinguish those two recipes; use the creative tab for the item you cannot obtain, or update to dev.60 or later.

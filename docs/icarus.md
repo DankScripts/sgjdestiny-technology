@@ -16,7 +16,7 @@ Icarus Base on P4X-351 is the planetary base that launched the expedition to *De
 |:-:|:-:|:-:|
 | <img src="{{ '/assets/images/icarus/icarus_computer.png' | relative_url }}" alt="Icarus dialing computer model" width="128" height="128"> | <img src="{{ '/assets/images/icarus/icarus_dhd.png' | relative_url }}" alt="Icarus DHD model" width="128" height="128"> | <img src="{{ '/assets/images/icarus/f302.png' | relative_url }}" alt="F-302 item model" width="128" height="128"> |
 
-The equipment pictures on these pages are rendered from the development build's models, not in-game screenshots. Most show inventory models; placed vehicles and multi-block assemblies can look different. The DHD picture shows its placed model. Recipes below reflect dev.59; check JEI for your installed build.
+The equipment pictures on these pages are rendered from the development build's models, not in-game screenshots. Most show inventory models; placed vehicles and multi-block assemblies can look different. The DHD picture shows its placed model. Recipe tables note build-specific changes; check JEI for your installed build.
 
 | Goal | Read this |
 |:--|:--|
