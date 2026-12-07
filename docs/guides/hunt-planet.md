@@ -25,7 +25,7 @@ Select **Forest Planet** from the known destinations on the handheld gate page, 
 
 ## Space Deer
 
-Herds of two to four piebald, brown-and-white deer graze the forest. As in the episode, they are curious rather than skittish: they wander up to look at you and only bolt when hurt or when a Beast is near. Feed and breed them with wheat.
+Piebald, brown-and-white Space Deer graze alone or in herds. From dev.63, natural spawn groups vary randomly from one to five, and nearby adults follow herd leaders. They spawn more readily on the forest floor, including in previously explored chunks, subject to population limits. As in the episode, they are curious rather than skittish: they wander up to look at you and only bolt when hurt or when a Beast is near. Feed and breed them with wheat.
 
 Space Deer drop **Raw Space Deer Meat** (cooked if they were on fire) and sometimes leather. Cook the meat into a **Space Deer Steak** for the [Destiny Space Deer Dinner]({{ '/icarus/mess-hall.html' | relative_url }}#destiny-galley).
 
