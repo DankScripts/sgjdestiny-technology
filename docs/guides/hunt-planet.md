@@ -29,14 +29,20 @@ Herds of two to four piebald, brown-and-white deer graze the forest. As in the e
 
 Space Deer drop **Raw Space Deer Meat** (cooked if they were on fire) and sometimes leather. Cook the meat into a **Space Deer Steak** for the [Destiny Space Deer Dinner]({{ '/icarus/mess-hall.html' | relative_url }}#destiny-galley).
 
+## Forest Birds and Space Squirrels
+
+Forest Birds fly around the trees and drop edible meat and feathers. Space Squirrels live on the forest floor, can be bred with sweet berries, and drop edible meat and sometimes rabbit hide.
+
+From dev.62, both species use a separate, limited natural-spawn pool from Space Deer, and squirrels can spawn on the forest's podzol and coarse dirt as well as grass. This also applies to previously explored chunks: stay on the planet with natural mob spawning enabled and give wildlife time to appear. Spawning is not immediate or guaranteed.
+
 ## The Beast
 
-The planet's apex predator: a large, dark, six-legged, cat-like carnivore with four bony horns on its face. Beasts are intelligent and live in family groups, so they spawn as an adult with up to two young.
+The planet's apex predator: a large, dark, six-legged, cat-like carnivore with four bony horns on its face. Natural spawns are solitary adults.
 
 - Beasts hunt players and Space Deer, day or night.
 - **Fire keeps them away.** In the episode, the creature spared T.J. and Reynolds once it saw they could make fire. In game, a Beast will not attack a player standing within 5 blocks of fire or a lit campfire, and gives up the chase if you reach one.
 - Adults have 40 health and hit hard; the young are smaller, faster and weaker.
-- They drop leather and bones.
+- They drop leather and sometimes Beast Teeth. Each tooth can be crafted into two bone meal.
 
 {: .warning }
-Bring a campfire or flint and steel. Lighting a fire is the best defence if a Beast family finds you.
+Bring a campfire or flint and steel. Lighting a fire is the best defence if a Beast finds you.
