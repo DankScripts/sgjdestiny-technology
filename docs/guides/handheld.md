@@ -17,7 +17,9 @@ Use the remote to open its interface. While it is open:
 - The **KINO** side button shows Kino controls.
 - The bottom side button goes back or closes the interface.
 
-Sneak-use with the interface closed changes which page opens on the next normal use; it does not switch an open screen. On NeoForge, if the remote opened directly to Kino control, its gate list is empty even after selecting **GATE**. Close it and check the remote's tooltip. If it is in Kino Control mode, sneak-use it to select gate mode, then use it normally again. A usable gate or DHD is still needed to load the list.
+Sneak-use with the interface closed changes which page opens on the next normal use; it does not switch an open screen. In the NeoForge dev.69 test build, the **GATE** tab also loads the available destinations when the remote opens on the Kino page. A usable gate or DHD is still needed to load the list.
+
+On earlier NeoForge builds, the gate list remains empty if the remote opened directly to Kino control. Close it and check the tooltip; if it is in Kino Control mode, sneak-use it to select gate mode, then use it normally again.
 
 Deploying, flying, and recalling a Kino do not require a nearby gate; a deployed Kino keeps its own chunk loaded as it travels.
 
